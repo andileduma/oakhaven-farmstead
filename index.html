@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oakhaven Farmstead &amp; Agrihood</title>
+  <meta name="description" content="Room to breathe, harvest, and ride, where childhood and country living unfold across open sky.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header is-framed-top" data-site-header>
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-mark">Oakhaven Farmstead</a>
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="./index.html" aria-current="page">The Farmstead</a>
+        <a href="./orchards-and-trails.html">Orchards &amp; Trails</a>
+        <a href="./life-here.html">Life Here</a>
+        <a href="./homesteads.html">Homesteads</a>
+        <a href="./index.html#enquire" class="nav-enquire-pill">Enquire</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open Menu">
+        <span>Menu</span>
+        <span class="menu-lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="drawer-top">
+      <a href="./index.html" class="brand-mark">Oakhaven Farmstead</a>
+      <button type="button" class="drawer-close" data-drawer-close>Close</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile Navigation">
+      <a href="./index.html" aria-current="page">The Farmstead</a>
+      <a href="./orchards-and-trails.html">Orchards &amp; Trails</a>
+      <a href="./life-here.html">Life Here</a>
+      <a href="./homesteads.html">Homesteads</a>
+      <a href="./index.html#enquire">Enquire</a>
+    </nav>
+    <div class="drawer-foot">
+      <p>Sheltered Winelands &amp; Midlands Valley Corridor, South Africa</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- Connect: Framed 32px Limestone Border Expanding Hero -->
+    <section class="hero-limestone-stage" data-hero-stage aria-label="Oakhaven Farmstead Arrival">
+      <div class="hero-limestone-frame" data-hero-frame>
+        <img src="./images/hero-paddocks.jpg" alt="Golden morning light over misty valley pastures and post and rail paddocks" class="hero-media-fill">
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-center-stack">
+          <p class="eyebrow eyebrow-dark" data-gsap="reveal-text">Oakhaven Farmstead &amp; Agrihood</p>
+          <h1 class="hero-headline" data-gsap="reveal-text">Modern country living, rooted in working land</h1>
+          <p class="hero-subline" data-gsap="reveal-text">Room to breathe, harvest, and ride, where childhood and country living unfold across open sky.</p>
+          <a href="#country-chapters" class="pill-cta pill-cta-light">Walk the Land</a>
+        </div>
+        <a href="#country-chapters" class="hero-scroll-cue">
+          <span>Scroll to walk the valley</span>
+          <span class="scroll-stem" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Identify: Dawn to Dusk Horizontal Drag Filmstrip -->
+    <section id="country-chapters" class="band band-base" aria-labelledby="chapters-heading">
+      <div class="container">
+        <div class="filmstrip-header">
+          <div class="filmstrip-heading-col">
+            <p class="eyebrow" data-gsap="reveal-text">Dawn to Dusk on the Land</p>
+            <h2 id="chapters-heading" class="section-headline" data-gsap="reveal-text">Four unhurried chapters of country living</h2>
+          </div>
+          <div class="filmstrip-controls">
+            <span class="rail-cue">Drag or glide across the day</span>
+            <button type="button" class="rail-btn" data-filmstrip-prev aria-label="Previous Chapter">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10.5 3.5L6 8L10.5 12.5" stroke="currentColor" stroke-width="1.25"/></svg>
+            </button>
+            <button type="button" class="rail-btn" data-filmstrip-next aria-label="Next Chapter">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5.5 3.5L10 8L5.5 12.5" stroke="currentColor" stroke-width="1.25"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="filmstrip-viewport" data-filmstrip-viewport tabindex="0" aria-label="Dawn to Dusk Country Chapters">
+        <div class="filmstrip-track">
+          <article class="filmstrip-slide">
+            <div class="filmstrip-media">
+              <img src="./images/equestrian-stables.jpg" alt="Warm timber stables and horses ready for an early valley ride" data-gsap="reveal-image">
+            </div>
+            <div class="filmstrip-caption">
+              <h3>First Light &middot; Paddocks &amp; Bridle Trails</h3>
+              <p class="body-copy">Ride at sunrise along misty post and rail paddocks and private valley bridle paths.</p>
+              <a href="./orchards-and-trails.html" class="editorial-link">Explore Orchards &amp; Trails</a>
+            </div>
+          </article>
+
+          <article class="filmstrip-slide">
+            <div class="filmstrip-media">
+              <img src="./images/orchards-harvest.jpg" alt="Sunlit heritage olive and stone fruit orchards with fresh harvest baskets" data-gsap="reveal-image">
+            </div>
+            <div class="filmstrip-caption">
+              <h3>Midday Harvest &middot; Heritage Orchards &amp; Barn Deli</h3>
+              <p class="body-copy">Gather seasonal fruit, estate olive oil, and warm sourdough while our growers tend every orchard.</p>
+              <a href="./orchards-and-trails.html" class="editorial-link">Visit Orchards &amp; Trails</a>
+            </div>
+          </article>
+
+          <article class="filmstrip-slide">
+            <div class="filmstrip-media">
+              <img src="./images/dam-family-trails.jpg" alt="Family walking and exploring beside a calm farmstead trout dam and dirt trail" data-gsap="reveal-image">
+            </div>
+            <div class="filmstrip-caption">
+              <h3>Afternoon Water &middot; Trout Dams &amp; Family Paths</h3>
+              <p class="body-copy">Children cycle quiet gravel lanes, fish clear trout dams, and roam safe shaded woods.</p>
+              <a href="./life-here.html" class="editorial-link">Discover Life Here</a>
+            </div>
+          </article>
+
+          <article class="filmstrip-slide">
+            <div class="filmstrip-media">
+              <img src="./images/fireside-barn-dining.jpg" alt="Lantern lit timber barn dining table prepared for an evening harvest supper" data-gsap="reveal-image">
+            </div>
+            <div class="filmstrip-caption">
+              <h3>Evening Hearth &middot; Fireside Homestead Gatherings</h3>
+              <p class="body-copy">Share unhurried harvest suppers beneath warm timber rafters as twilight settles across the valley.</p>
+              <a href="./homesteads.html" class="editorial-link">Explore Homesteads</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="container filmstrip-progress-wrap">
+        <div class="filmstrip-progress-track" aria-hidden="true">
+          <div class="filmstrip-progress-fill" data-filmstrip-progress></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Differentiate: Full Bleed Golden Hour Valley Aerial + Open Growers Comparison -->
+    <section aria-labelledby="agrihood-heading">
+      <div class="aerial-stage">
+        <img src="./images/valley-aerial-golden.jpg" alt="Golden hour valley aerial across open pastures, orchards, spring fed dams, and homesteads" class="hero-media-fill" data-gsap="reveal-image">
+        <div class="aerial-scrim" aria-hidden="true"></div>
+        <div class="container aerial-content">
+          <div class="aerial-intro">
+            <p class="eyebrow eyebrow-dark" data-gsap="reveal-text">The Working Agrihood</p>
+            <h2 id="agrihood-heading" class="section-headline" data-gsap="reveal-text">Your life on the land, cared for by our Growers Collective</h2>
+            <p class="body-copy body-copy-dark" data-gsap="reveal-text">Quiet low density hamlets sit inside working pastures and heritage groves tended daily by our permanent agricultural team.</p>
+          </div>
+          <div class="horizon-numerals-row">
+            <div class="horizon-metric" data-gsap="reveal-text">
+              <p class="horizon-numeral">580 ha</p>
+              <span class="horizon-metric-label">Working Valley Farmstead</span>
+            </div>
+            <div class="horizon-metric" data-gsap="reveal-text">
+              <p class="horizon-numeral">78%</p>
+              <span class="horizon-metric-label">Open Pasture &amp; Orchards</span>
+            </div>
+            <div class="horizon-metric" data-gsap="reveal-text">
+              <p class="horizon-numeral">32 km</p>
+              <span class="horizon-metric-label">Private Trails</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="band band-surface">
+        <div class="container comparison-grid">
+          <div data-gsap="reveal-text">
+            <h3 class="comparison-col-heading">How You Live Here</h3>
+            <ul class="hairline-list">
+              <li>Wake beside sunlit olive groves, grazing horses, and seasonal produce delivered to the Barn Deli.</li>
+              <li>Walk, ride, or swim whenever the day invites you without ever managing farm staff or tractors.</li>
+              <li>Keep a kitchen garden if you wish, or enjoy natural pasture right up to your veranda.</li>
+            </ul>
+          </div>
+          <div data-gsap="reveal-text">
+            <h3 class="comparison-col-heading">What the Growers Collective Handles</h3>
+            <ul class="hairline-list">
+              <li>All orchard pruning, organic harvesting, pasture rotation, and seasonal firebreak clearing across the entire valley.</li>
+              <li>Alien vegetation clearing, spring fed dam ecology, and daily upkeep of every trail and paddock fence.</li>
+              <li>Managed livestock grazing, shared equestrian arenas, and transparent estate levy stewardship through every season.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore: Overlapping Dual Photo Parallax Field Notebook -->
+    <section class="band band-base" aria-labelledby="materiality-heading">
+      <div class="container notebook-grid" data-parallax-group>
+        <div class="parallax-stage">
+          <div class="parallax-primary" data-speed="0.9">
+            <img src="./images/barn-homestead.jpg" alt="Contemporary stone and timber barn homestead framed by sunlit country pasture" data-gsap="reveal-image">
+          </div>
+          <div class="parallax-inset" data-speed="1.08">
+            <img src="./images/field-stone-timber.jpg" alt="Tactile close detail of dry packed river stone, weathered oak timber, and lantern light" data-gsap="reveal-image">
+          </div>
+        </div>
+
+        <div class="notebook-notes-col">
+          <div>
+            <p class="eyebrow" data-gsap="reveal-text">Materiality &amp; Land Craft</p>
+            <h2 id="materiality-heading" class="section-headline" data-gsap="reveal-text">Dry stone, seasoned oak, and patient valley stewardship</h2>
+          </div>
+
+          <div class="field-notes-stack">
+            <article class="field-note" data-gsap="reveal-text">
+              <span class="field-note-index">01</span>
+              <h3>Dry Packed Valley Stone</h3>
+              <p class="body-copy">Hand laid valley stone walls ground every homestead into the hillside and weather softly through winter rain and summer sun.</p>
+            </article>
+            <article class="field-note" data-gsap="reveal-text">
+              <span class="field-note-index">02</span>
+              <h3>Weathered Timber &amp; Corrugated Iron</h3>
+              <p class="body-copy">Honest barn roof profiles, deep shaded verandas, and seasoned oak trusses create cool interiors rooted in local farmstead craft.</p>
+            </article>
+            <article class="field-note" data-gsap="reveal-text">
+              <span class="field-note-index">03</span>
+              <h3>Saddle Rooms &amp; Seasonal Harvests</h3>
+              <p class="body-copy">From quiet timber saddle rooms to spring fed trout dams, every acre is tended gently for horses, wildlife, and families.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Validate: Visual Country to Town Panoramic Horizon Ribbon -->
+    <section class="band band-base" aria-labelledby="proximity-heading">
+      <div class="container horizon-intro-wrap">
+        <div>
+          <p class="eyebrow" data-gsap="reveal-text">Worlds Away, Minutes From Town</p>
+          <h2 id="proximity-heading" class="section-headline" data-gsap="reveal-text">Deep country quiet without rural isolation</h2>
+        </div>
+        <p class="body-copy" data-gsap="reveal-text">Morning school runs, village bakeries, and private medical care remain minutes down a scenic valley road.</p>
+      </div>
+
+      <div class="horizon-ribbon">
+        <img src="./images/valley-aerial-golden.jpg" alt="Panoramic valley horizon stretching from sheltered pastures toward nearby village roads" class="horizon-ribbon-img" data-gsap="reveal-image">
+        <div class="horizon-ribbon-scrim" aria-hidden="true"></div>
+        <svg class="horizon-contour-svg" viewBox="0 0 1440 520" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 370 C 260 320, 420 215, 720 205 C 1020 195, 1180 285, 1440 245" fill="none" stroke="#DDD4C6" stroke-width="1.25" stroke-opacity="0.72"/>
+          <path d="M0 420 C 310 380, 520 285, 820 275 C 1090 265, 1260 335, 1440 305" fill="none" stroke="#DDD4C6" stroke-width="1.25" stroke-opacity="0.35"/>
+        </svg>
+
+        <div class="container horizon-pins-stage">
+          <article class="elevation-pin" data-gsap="reveal-text">
+            <div class="pin-marker">
+              <span class="pin-dot" aria-hidden="true"></span>
+              <span class="pin-time">4 MIN</span>
+            </div>
+            <span class="pin-stem" aria-hidden="true"></span>
+            <h3 class="pin-destination">Village Cafes &amp; Artisans</h3>
+            <p class="pin-detail">Morning espresso, sourdough bakeries, farm grocers, and local makers along the valley lane.</p>
+          </article>
+
+          <article class="elevation-pin" data-gsap="reveal-text">
+            <div class="pin-marker">
+              <span class="pin-dot" aria-hidden="true"></span>
+              <span class="pin-time">8 MIN</span>
+            </div>
+            <span class="pin-stem" aria-hidden="true"></span>
+            <h3 class="pin-destination">Independent Country Schools</h3>
+            <p class="pin-detail">Safe school transport and an easy morning drive to leading independent day and boarding schools.</p>
+          </article>
+
+          <article class="elevation-pin" data-gsap="reveal-text">
+            <div class="pin-marker">
+              <span class="pin-dot" aria-hidden="true"></span>
+              <span class="pin-time">12 MIN</span>
+            </div>
+            <span class="pin-stem" aria-hidden="true"></span>
+            <h3 class="pin-destination">Private Hospital &amp; Highway</h3>
+            <p class="pin-detail">Full private hospital care, essential retail, and smooth highway access toward the city and airport.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Consider: Full Width Alternating 58/42 & 42/58 Hamlet Lookbook Spreads -->
+    <section class="band band-base" aria-labelledby="hamlets-heading">
+      <div class="container">
+        <div class="lookbook-header">
+          <div class="lookbook-header-main">
+            <p class="eyebrow" data-gsap="reveal-text">The Four Hamlets</p>
+            <h2 id="hamlets-heading" class="section-headline" data-gsap="reveal-text">Generous acreage shaped around how your family lives</h2>
+          </div>
+          <p class="lookbook-range" data-gsap="reveal-text">R4.2M to R12.8M</p>
+        </div>
+
+        <div class="lookbook-stack">
+          <article class="lookbook-spread">
+            <div class="lookbook-media">
+              <img src="./images/orchards-harvest.jpg" alt="Sunlit olive and stone fruit groves bordering elevated residential orchard stands" data-gsap="reveal-image">
+            </div>
+            <div class="lookbook-info" data-gsap="reveal-text">
+              <p class="lookbook-setting">North facing olive and stone fruit terraces</p>
+              <h3 class="editorial-subhead">The Orchard Acre Stands</h3>
+              <div class="lookbook-meta-row">
+                <span>4,000 sqm to 6,500 sqm</span>
+                <span>From R4.2M</span>
+                <span class="lookbook-status">Limited Stands Available</span>
+              </div>
+              <p class="body-copy">Sunlit orchard stands bordering working groves, ideal for a calm modern barn home with zero farming chores.</p>
+              <a href="./homesteads.html#orchard-acre" class="editorial-link">Explore Hamlet</a>
+            </div>
+          </article>
+
+          <article class="lookbook-spread is-reversed">
+            <div class="lookbook-media">
+              <img src="./images/dam-family-trails.jpg" alt="Elevated meadow pastures sloping gently toward clear spring fed valley trout dams" data-gsap="reveal-image">
+            </div>
+            <div class="lookbook-info" data-gsap="reveal-text">
+              <p class="lookbook-setting">Elevated pastures overlooking spring fed trout dams</p>
+              <h3 class="editorial-subhead">Meadow Dam Farmettes</h3>
+              <div class="lookbook-meta-row">
+                <span>1.4 ha to 2.2 ha</span>
+                <span>From R6.9M</span>
+                <span class="lookbook-status">Select Farmettes Available</span>
+              </div>
+              <p class="body-copy">Expansive valley farmettes zoned for two independent homesteads plus a barn for multigenerational family living.</p>
+              <a href="./homesteads.html#meadow-dam" class="editorial-link">Explore Hamlet</a>
+            </div>
+          </article>
+
+          <article class="lookbook-spread">
+            <div class="lookbook-media">
+              <img src="./images/equestrian-stables.jpg" alt="Timber equestrian stables beside generous post and rail paddock acreage" data-gsap="reveal-image">
+            </div>
+            <div class="lookbook-info" data-gsap="reveal-text">
+              <p class="lookbook-setting">Direct paddock gates onto private bridle trails</p>
+              <h3 class="editorial-subhead">The Homestead Paddocks</h3>
+              <div class="lookbook-meta-row">
+                <span>2.0 ha to 3.5 ha</span>
+                <span>R9.4M to R12.8M</span>
+                <span class="lookbook-status">Private Release Available</span>
+              </div>
+              <p class="body-copy">Private post and rail acreage steps from the timber stables, turnout paddocks, and quiet valley outrides.</p>
+              <a href="./homesteads.html#homestead-paddocks" class="editorial-link">Explore Hamlet</a>
+            </div>
+          </article>
+
+          <article class="lookbook-spread is-reversed">
+            <div class="lookbook-media">
+              <img src="./images/fireside-barn-dining.jpg" alt="Warm lantern lit stone and oak cottage hearth beside the village green" data-gsap="reveal-image">
+            </div>
+            <div class="lookbook-info" data-gsap="reveal-text">
+              <p class="lookbook-setting">Walkable village green beside The Heritage Barn Deli</p>
+              <h3 class="editorial-subhead">Heritage Barn Cottages</h3>
+              <div class="lookbook-meta-row">
+                <span>1,800 sqm to 2,600 sqm</span>
+                <span>From R5.4M</span>
+                <span class="lookbook-status">Completed &amp; Plot Options</span>
+              </div>
+              <p class="body-copy">Completed stone and oak cottages near the Barn Deli for effortless country weekends or lock up and leave living.</p>
+              <a href="./homesteads.html#heritage-barn" class="editorial-link">Explore Hamlet</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reassure: Sticky Left Manifesto (38%) + Right Borderless Hairline Accordion (62%) -->
+    <section class="band band-surface" aria-labelledby="reassure-heading">
+      <div class="container reassure-grid">
+        <div class="reassure-sticky" data-gsap="reveal-text">
+          <p class="eyebrow">Practical Country Certainty</p>
+          <h2 id="reassure-heading" class="section-headline">Country freedom, quietly looked after</h2>
+          <p class="body-copy">Every practical question of rural ownership is answered clearly in plain English before you choose a stand or homestead.</p>
+        </div>
+
+        <div class="accordion-list" data-accordion>
+          <article class="accordion-item is-open" data-accordion-item>
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="true">
+              <span class="accordion-title">Managed Land Without Farm Admin</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="1.25"/></svg>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>Our permanent Growers Collective maintains all shared pastures, heritage orchards, firebreaks, and alien vegetation clearing. You enjoy seasonal valley harvests and quiet views without hiring farm staff or buying machinery.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item" data-accordion-item>
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="false">
+              <span class="accordion-title">Two Homesteads Plus Barn Zoning</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="1.25"/></svg>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>Qualifying valley farmettes permit two full independent homesteads plus a generous barn or studio under one title. Flexible building windows let families plan patiently without rushed construction penalties.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item" data-accordion-item>
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="false">
+              <span class="accordion-title">Borehole Water &amp; Solar Readiness</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="1.25"/></svg>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>Every stand receives a licensed borehole allocation, rainwater storage guidance, and three phase solar readiness. Independent valley infrastructure keeps homes, paddocks, and remote workspaces running smoothly through every season.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="accordion-item" data-accordion-item>
+            <button type="button" class="accordion-trigger" data-accordion-trigger aria-expanded="false">
+              <span class="accordion-title">Discreet 24 Hour Perimeter Security</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="1.25"/></svg>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel-inner">
+                <p>Thermal perimeter monitoring, controlled gatehouse access, and trained farm scale rangers protect the valley quietly. Security blends naturally into post and rail fencing so the landscape always feels open and calm.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust: Full Width 16:9 Panoramic Portrait + Dual Open Margin Reflections -->
+    <section class="band band-base" aria-labelledby="voices-heading">
+      <div class="container">
+        <div class="trust-header">
+          <p class="eyebrow" data-gsap="reveal-text">Voices of the Valley</p>
+          <h2 id="voices-heading" class="section-headline" data-gsap="reveal-text">Lived by families, tended by hands who know this soil</h2>
+        </div>
+
+        <div class="trust-panorama">
+          <img src="./images/resident-orchard-panorama.jpg" alt="Family walking through sunlit olive groves alongside the Oakhaven estate head grower" data-gsap="reveal-image">
+        </div>
+
+        <div class="reflections-grid">
+          <figure class="reflection-item" data-gsap="reveal-text">
+            <blockquote class="reflection-quote">&ldquo;We moved out from Johannesburg knowing nothing about orchards or boreholes. Today our children ride to the dam after school while the Growers Collective keeps the whole valley thriving.&rdquo;</blockquote>
+            <figcaption class="reflection-cite">
+              <span class="reflection-author">Claire &amp; Pieter van der Merwe</span>
+              <span class="reflection-role">Meadow Dam Residents &middot; Moved From the City</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reflection-item" data-gsap="reveal-text">
+            <blockquote class="reflection-quote">&ldquo;Good land asks for daily rhythm, not weekend panic. Our team prunes every grove, turns out the horses at dawn, and leaves homeowners free to enjoy the valley.&rdquo;</blockquote>
+            <figcaption class="reflection-cite">
+              <span class="reflection-author">Sipho Ndlovu &amp; Hannah Reid</span>
+              <span class="reflection-role">Head Grower &amp; Equestrian Manager, Oakhaven</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Act: Full Bleed 90vh Golden Hour Pasture Banner + 4 Question Private Land Tour Flow -->
+    <section id="enquire" class="enquire-banner" aria-labelledby="enquire-heading">
+      <img src="./images/hero-paddocks.jpg" alt="Warm golden hour sunlight settling over Oakhaven valley pastures and wooden paddock rails" class="hero-media-fill">
+      <div class="enquire-scrim" aria-hidden="true"></div>
+      <div class="container enquire-layout">
+        <div class="enquire-intro" data-gsap="reveal-text">
+          <p class="eyebrow eyebrow-dark">Private Land Tour</p>
+          <h2 id="enquire-heading" class="section-headline">Walk the valley in your own time</h2>
+          <p class="body-copy body-copy-dark">Share four brief preferences so our land specialist prepares the right hamlets and introductions for your visit.</p>
+        </div>
+
+        <form class="tour-flow" data-tour-flow novalidate>
+          <div data-flow-progress-wrap>
+            <div class="flow-progress-meta">
+              <span class="flow-counter" data-flow-counter>Question 1 of 4</span>
+              <span class="flow-prefill-note" data-flow-prefill-note></span>
+            </div>
+            <div class="flow-progress-bar" aria-hidden="true">
+              <div class="flow-progress-fill" data-flow-progress></div>
+            </div>
+          </div>
+
+          <div class="flow-stage" data-flow-stage>
+            <div class="flow-panel is-active" data-flow-panel="0">
+              <h3 class="flow-prompt">How do you picture your days on the land?</h3>
+              <div class="flow-options" role="group" aria-label="How do you picture your days on the land?">
+                <button type="button" class="flow-option" data-flow-option data-field="journey" data-journey-key="managed-farmette" data-specialist="growers" data-value="Managed Farmette (Collective Farms the Land)" aria-pressed="false">
+                  <span>Managed Farmette (Collective Farms the Land)</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="flow-option" data-flow-option data-field="journey" data-journey-key="multigenerational" data-specialist="architectural" data-value="Multigenerational Homestead (Two Homes &amp; Barn)" aria-pressed="false">
+                  <span>Multigenerational Homestead (Two Homes &amp; Barn)</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="flow-option" data-flow-option data-field="journey" data-journey-key="equestrian" data-specialist="equestrian" data-value="Equestrian &amp; Bridle Trail Living" aria-pressed="false">
+                  <span>Equestrian &amp; Bridle Trail Living</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="flow-option" data-flow-option data-field="journey" data-journey-key="village-cottage" data-specialist="growers" data-value="Village Barn Cottage &amp; Orchard Life" aria-pressed="false">
+                  <span>Village Barn Cottage &amp; Orchard Life</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="flow-panel" data-flow-panel="1">
+              <h3 class="flow-prompt">What matters most for your household?</h3>
+              <div class="flow-options" role="group" aria-label="What matters most for your household?">
+                <button type="button" class="flow-option" data-flow-option data-field="priority" data-value="Close to Country Schools &amp; Safe Play" aria-pressed="false">
+                  <span>Close to Country Schools &amp; Safe Play</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="flow-option" data-flow-option data-field="priority" data-value="Stabling, Paddocks &amp; Riding Trails" aria-pressed="false">
+                  <span>Stabling, Paddocks &amp; Riding Trails</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="flow-option" data-flow-option data-field="priority" data-value="Independent Water, Solar &amp; Managed Orchards" aria-pressed="false">
+                  <span>Independent Water, Solar &amp; Managed Orchards</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="flow-option" data-flow-option data-field="priority" data-value="Generous Space for Extended Family" aria-pressed="false">
+                  <span>Generous Space for Extended Family</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="flow-panel" data-flow-panel="2">
+              <h3 class="flow-prompt">How would you prefer to explore Oakhaven?</h3>
+              <div class="flow-options" role="group" aria-label="How would you prefer to explore Oakhaven?">
+                <button type="button" class="flow-option" data-flow-option data-field="format" data-value="Private 4x4 Boundary &amp; Acreage Drive" aria-pressed="false">
+                  <span>Private 4x4 Boundary &amp; Acreage Drive</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="flow-option" data-flow-option data-field="format" data-value="Guided Walk of the Orchards &amp; Barn Deli" aria-pressed="false">
+                  <span>Guided Walk of the Orchards &amp; Barn Deli</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="flow-option" data-flow-option data-field="format" data-value="Private Live Video Land Briefing" aria-pressed="false">
+                  <span>Private Live Video Land Briefing</span>
+                  <span class="flow-option-dot" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="flow-panel" data-flow-panel="3">
+              <h3 class="flow-prompt">Where should we confirm your private land tour?</h3>
+              <div class="flow-fields">
+                <div class="flow-field">
+                  <label for="tour-full-name">Full Name</label>
+                  <input id="tour-full-name" name="fullName" type="text" autocomplete="name" placeholder="Your full name" required>
+                </div>
+                <div class="flow-field">
+                  <label for="tour-contact">Mobile, WhatsApp or Email</label>
+                  <input id="tour-contact" name="contactDetail" type="text" autocomplete="email" placeholder="Phone number or email address" required>
+                </div>
+              </div>
+            </div>
+
+            <div class="flow-confirmation" data-flow-confirmation aria-live="polite">
+              <p class="confirmation-specialist" data-confirm-specialist></p>
+              <h3 class="flow-prompt" data-confirm-headline></h3>
+              <p class="confirmation-message" data-confirm-message></p>
+              <p class="confirmation-summary-title" data-confirm-summary-title></p>
+              <ul class="confirmation-summary-list" data-confirm-summary-list></ul>
+              <div>
+                <button type="button" class="editorial-link editorial-link-dark" data-flow-restart>Adjust preferences</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="flow-error" data-flow-error role="alert"></p>
+
+          <div class="flow-actions" data-flow-actions>
+            <button type="button" class="flow-back-btn" data-flow-back hidden>Back</button>
+            <button type="button" class="pill-cta pill-cta-light" data-flow-next>Continue</button>
+            <button type="submit" class="pill-cta" data-flow-submit hidden>Book Private Land Tour</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand-name">Oakhaven Farmstead &amp; Agrihood</p>
+          <p class="body-copy body-copy-muted-dark">Five hundred and eighty hectares of sheltered working pastures, heritage orchards, and unhurried country living.</p>
+        </div>
+
+        <div>
+          <p class="footer-col-label">Explore the Valley</p>
+          <ul class="footer-links">
+            <li><a href="./index.html">The Farmstead</a></li>
+            <li><a href="./orchards-and-trails.html">Orchards &amp; Trails</a></li>
+            <li><a href="./life-here.html">Life Here</a></li>
+            <li><a href="./homesteads.html">Homesteads</a></li>
+            <li><a href="./index.html#enquire">Enquire</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-label">Private Tours &amp; Governance</p>
+          <p class="body-copy body-copy-muted-dark">Private 4x4 land tours daily by appointment, 08:00 to 17:30. Main Valley Gatehouse open 24 hours.</p>
+          <div class="footer-utility-wrap">
+            <a href="./architect-and-hoa.html" class="editorial-link editorial-link-dark">Architect Controls &amp; HOA Portal</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Sheltered Winelands &amp; Midlands Valley Corridor, South Africa</span>
+        <span>&copy; 2026 Oakhaven Farmstead &amp; Agrihood. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

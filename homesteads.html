@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homesteads &middot; Oakhaven Farmstead</title>
+  <meta name="description" content="Honest modern barn architecture crafted in valley stone and timber across four distinct pastoral hamlets.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header" data-site-header>
+    <div class="container header-inner">
+      <a href="./index.html" class="brand-mark">Oakhaven Farmstead</a>
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="./index.html">The Farmstead</a>
+        <a href="./orchards-and-trails.html">Orchards &amp; Trails</a>
+        <a href="./life-here.html">Life Here</a>
+        <a href="./homesteads.html" aria-current="page">Homesteads</a>
+        <a href="./index.html#enquire" class="nav-enquire-pill">Enquire</a>
+      </nav>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open Menu">
+        <span>Menu</span>
+        <span class="menu-lines" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" data-mobile-drawer aria-hidden="true">
+    <div class="drawer-top">
+      <a href="./index.html" class="brand-mark">Oakhaven Farmstead</a>
+      <button type="button" class="drawer-close" data-drawer-close>Close</button>
+    </div>
+    <nav class="drawer-nav" aria-label="Mobile Navigation">
+      <a href="./index.html">The Farmstead</a>
+      <a href="./orchards-and-trails.html">Orchards &amp; Trails</a>
+      <a href="./life-here.html">Life Here</a>
+      <a href="./homesteads.html" aria-current="page">Homesteads</a>
+      <a href="./index.html#enquire">Enquire</a>
+    </nav>
+    <div class="drawer-foot">
+      <p>Sheltered Winelands &amp; Midlands Valley Corridor, South Africa</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- Emotional Hero -->
+    <section class="subpage-hero" aria-labelledby="homesteads-hero-heading">
+      <img src="./images/barn-homestead.jpg" alt="Modern stone, oak, and corrugated iron barn homestead bathed in warm afternoon light" class="hero-media-fill">
+      <div class="aerial-scrim" aria-hidden="true"></div>
+      <div class="container subpage-hero-content">
+        <p class="eyebrow eyebrow-dark" data-gsap="reveal-text">Homesteads &amp; Hamlets</p>
+        <h1 id="homesteads-hero-heading" class="hero-headline" data-gsap="reveal-text">Architecture that belongs quietly to the valley floor</h1>
+        <p class="body-copy body-copy-dark" data-gsap="reveal-text">Four low density residential hamlets from R4.2M to R12.8M, shaped around dry packed stone, weathered oak, and open grazing views.</p>
+      </div>
+    </section>
+
+    <!-- Lifestyle Vision (55/45 Spread) -->
+    <section class="band band-base" aria-labelledby="barn-craft-heading">
+      <div class="container spread-55-45">
+        <div class="spread-media">
+          <img src="./images/field-stone-timber.jpg" alt="Hand laid river stone masonry paired with seasoned oak beams and soft lantern light" data-gsap="reveal-image">
+        </div>
+        <div class="spread-copy" data-gsap="reveal-text">
+          <p class="eyebrow">Modern Barn Craft</p>
+          <h2 id="barn-craft-heading" class="section-headline">Generous verandas, natural stone, and zero suburban clutter</h2>
+          <p class="body-copy">Every homestead is oriented for winter sun, summer cross breezes, and quiet privacy beneath honest pitched corrugated iron roofs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Relevant Hamlets Visual Lookbook (Alternating 55/45 Spreads with Deep Anchors) -->
+    <section class="band band-base" aria-label="Four Pastoral Hamlets">
+      <div class="container lookbook-stack">
+        <article id="orchard-acre" class="spread-55-45 is-reversed">
+          <div class="spread-media">
+            <img src="./images/orchards-harvest.jpg" alt="Sunlit olive groves bordering The Orchard Acre Stands" data-gsap="reveal-image">
+          </div>
+          <div class="spread-copy" data-gsap="reveal-text">
+            <h3 class="editorial-subhead">The Orchard Acre Stands</h3>
+            <div class="lookbook-meta-row">
+              <span>4,000 sqm to 6,500 sqm</span>
+              <span>From R4.2M</span>
+            </div>
+            <p class="body-copy">North facing orchard terraces from 4,000 sqm to 6,500 sqm bordered by working olive and stone fruit groves.</p>
+            <a href="./index.html?journey=managed-farmette#enquire" class="editorial-link">Explore Managed Farmette Living</a>
+          </div>
+        </article>
+
+        <article id="meadow-dam" class="spread-55-45">
+          <div class="spread-media">
+            <img src="./images/dam-family-trails.jpg" alt="Elevated meadow pastures overlooking valley trout dams" data-gsap="reveal-image">
+          </div>
+          <div class="spread-copy" data-gsap="reveal-text">
+            <h3 class="editorial-subhead">Meadow Dam Farmettes</h3>
+            <div class="lookbook-meta-row">
+              <span>1.4 ha to 2.2 ha</span>
+              <span>From R6.9M</span>
+            </div>
+            <p class="body-copy">Generous 1.4 ha to 2.2 ha valley meadows overlooking trout dams with rights for two homes plus a barn.</p>
+            <a href="./index.html?journey=multigenerational#enquire" class="editorial-link">Explore Multigenerational Homesteads</a>
+          </div>
+        </article>
+
+        <article id="homestead-paddocks" class="spread-55-45 is-reversed">
+          <div class="spread-media">
+            <img src="./images/equestrian-stables.jpg" alt="Timber stables and private paddocks along valley trails" data-gsap="reveal-image">
+          </div>
+          <div class="spread-copy" data-gsap="reveal-text">
+            <h3 class="editorial-subhead">The Homestead Paddocks</h3>
+            <div class="lookbook-meta-row">
+              <span>2.0 ha to 3.5 ha</span>
+              <span>R9.4M to R12.8M</span>
+            </div>
+            <p class="body-copy">Expansive 2.0 ha to 3.5 ha equestrian farmettes with private paddock gates opening directly onto riding trails.</p>
+            <a href="./index.html?journey=equestrian#enquire" class="editorial-link">Explore Equestrian Acreage</a>
+          </div>
+        </article>
+
+        <article id="heritage-barn" class="spread-55-45">
+          <div class="spread-media">
+            <img src="./images/fireside-barn-dining.jpg" alt="Warm lantern lit interior of a Heritage Barn Cottage" data-gsap="reveal-image">
+          </div>
+          <div class="spread-copy" data-gsap="reveal-text">
+            <h3 class="editorial-subhead">Heritage Barn Cottages</h3>
+            <div class="lookbook-meta-row">
+              <span>1,800 sqm to 2,600 sqm</span>
+              <span>From R5.4M</span>
+            </div>
+            <p class="body-copy">Completed 1,800 sqm to 2,600 sqm village green residences beside The Heritage Barn Deli for effortless country stays.</p>
+            <a href="./index.html?journey=village-cottage#enquire" class="editorial-link">Explore Heritage Barn Cottages</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Estate Evidence & Practical Answers -->
+    <section class="band band-surface" aria-label="Architectural Evidence and Practical Guidance">
+      <div class="container comparison-grid">
+        <div data-gsap="reveal-text">
+          <p class="eyebrow">Architectural Foundations</p>
+          <ul class="hairline-list">
+            <li>
+              <h3 class="evidence-item-title">Natural Vernacular Materiality</h3>
+              <p class="body-copy">Dry packed valley stone, seasoned oak timber, charcoal corrugated roofs, and earthy limewash plaster age with quiet dignity.</p>
+            </li>
+            <li>
+              <h3 class="evidence-item-title">Tested Borehole &amp; Solar Autonomy</h3>
+              <p class="body-copy">Every title includes a licensed borehole allocation, rainwater catchment integration, and three phase solar readiness from handover.</p>
+            </li>
+            <li>
+              <h3 class="evidence-item-title">Protected Sightlines &amp; Privacy</h3>
+              <p class="body-copy">Wide setback corridors and 78% preserved open land keep neighbouring homesteads softly tucked into the contour.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div data-gsap="reveal-text">
+          <p class="eyebrow">Ownership Clarity</p>
+          <ul class="hairline-list">
+            <li>
+              <h3 class="evidence-item-title">Transparent Price Guidance</h3>
+              <p class="body-copy">Serviced orchard stands begin at R4.2M while turnkey equestrian farmettes and completed homesteads range up to R12.8M.</p>
+            </li>
+            <li>
+              <h3 class="evidence-item-title">No Punitive Build Deadlines</h3>
+              <p class="body-copy">Patient building windows allow you to work calmly with your chosen architect without facing rushed penalty levies.</p>
+            </li>
+            <li>
+              <h3 class="evidence-item-title">Clear Material Guidance</h3>
+              <p class="body-copy">Simple one page barn craft guidelines welcome contemporary glass and steel while preventing jarring suburban plaster boxes.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resident Perspective -->
+    <section class="band band-base" aria-label="Homeowner Perspective">
+      <div class="container subpage-quote-wrap" data-gsap="reveal-text">
+        <blockquote class="subpage-quote-text">&ldquo;Our architect loved how clear and sensible the barn guidelines felt. The finished stone house looks like it grew from the meadow.&rdquo;</blockquote>
+        <div class="reflection-cite">
+          <span class="reflection-author">Gareth &amp; Lindiwe Nkosi</span>
+          <span class="reflection-role">Orchard Acre Homeowners</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tailored CTA Banner -->
+    <section class="subpage-cta-banner" aria-labelledby="homesteads-cta-heading">
+      <img src="./images/barn-homestead.jpg" alt="Contemporary stone and oak barn homestead in warm afternoon light" class="hero-media-fill">
+      <div class="enquire-scrim" aria-hidden="true"></div>
+      <div class="container subpage-cta-inner" data-gsap="reveal-text">
+        <p class="eyebrow eyebrow-dark">Private Acreage &amp; Cottage Viewing</p>
+        <h2 id="homesteads-cta-heading" class="section-headline">Walk the contours, cottages, and sun lines in person</h2>
+        <p class="body-copy body-copy-dark">Join our Land Specialist in a 4x4 to compare elevations, village cottages, and building envelopes across all four hamlets.</p>
+        <div class="cta-button-group">
+          <a href="./index.html?journey=village-cottage#enquire" class="pill-cta pill-cta-light">Explore Heritage Barn Cottages &amp; Stands</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand-name">Oakhaven Farmstead &amp; Agrihood</p>
+          <p class="body-copy body-copy-muted-dark">Five hundred and eighty hectares of sheltered working pastures, heritage orchards, and unhurried country living.</p>
+        </div>
+
+        <div>
+          <p class="footer-col-label">Explore the Valley</p>
+          <ul class="footer-links">
+            <li><a href="./index.html">The Farmstead</a></li>
+            <li><a href="./orchards-and-trails.html">Orchards &amp; Trails</a></li>
+            <li><a href="./life-here.html">Life Here</a></li>
+            <li><a href="./homesteads.html">Homesteads</a></li>
+            <li><a href="./index.html#enquire">Enquire</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-label">Private Tours &amp; Governance</p>
+          <p class="body-copy body-copy-muted-dark">Private 4x4 land tours daily by appointment, 08:00 to 17:30. Main Valley Gatehouse open 24 hours.</p>
+          <div class="footer-utility-wrap">
+            <a href="./architect-and-hoa.html" class="editorial-link editorial-link-dark">Architect Controls &amp; HOA Portal</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Sheltered Winelands &amp; Midlands Valley Corridor, South Africa</span>
+        <span>&copy; 2026 Oakhaven Farmstead &amp; Agrihood. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
